@@ -1,0 +1,87 @@
+{
+  "name": "Enes Külekci",
+  "alternateName": "Enes Kulekci",
+  "headline": "Management Information Systems Undergraduate · Boğaziçi University",
+  "pitch": "2nd-year Management Information Systems undergraduate student at Boğaziçi University (2024–2029) interested in software, AI tools, global travel, and active sports.",
+  "contact": {
+    "email": "enes.kulekci@hotmail.com",
+    "locations": [
+      "Istanbul (Bebek), Turkey",
+      "Silifke, Turkey"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Boğaziçi University",
+      "degree": "B.A. in Management Information Systems",
+      "period": "2024 – 2029",
+      "status": "2nd Year Undergraduate",
+      "location": "Istanbul, Turkey",
+      "highlights": [
+        "Studying management, information systems, and software foundations",
+        "Exploring software development and practical AI tooling"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "title": "Software & Systems",
+      "description": "Building clean web applications and learning modern software engineering workflows."
+    },
+    {
+      "title": "AI Tools",
+      "description": "Exploring LLM applications, conversational interfaces, and AI-assisted productivity."
+    },
+    {
+      "title": "Global Travel",
+      "description": "Curious about diverse cultures, international perspectives, and cross-border experiences."
+    },
+    {
+      "title": "Active Sports",
+      "description": "Competitive table tennis, distance running, and regular archery practice."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Turkish",
+      "level": "Native",
+      "cefr": "Native",
+      "percent": 100
+    },
+    {
+      "name": "English",
+      "level": "Advanced",
+      "cefr": "C1",
+      "percent": 88
+    },
+    {
+      "name": "Spanish",
+      "level": "Elementary",
+      "cefr": "A2",
+      "percent": 40
+    }
+  ],
+  "sportsAndActivities": [
+    {
+      "title": "Table Tennis — Mediterranean Region 1st Place",
+      "category": "Competition",
+      "description": "Achieved 1st place in the Mediterranean region, developing sharp focus, quick decision-making, and competitive discipline."
+    },
+    {
+      "title": "Distance Running",
+      "category": "Endurance",
+      "description": "Consistent endurance training focused on stamina, pacing, and long-term goal setting."
+    },
+    {
+      "title": "Archery Practice",
+      "category": "Precision",
+      "description": "Regular archery training emphasizing calm concentration, posture, and precision."
+    }
+  ],
+  "suggestedQuestions": [
+    "What is Enes studying at Boğaziçi University?",
+    "Which languages does Enes speak?",
+    "Tell me about his sports achievements",
+    "How can I contact Enes?"
+  ]
+}

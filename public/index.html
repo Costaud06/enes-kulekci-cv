@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enes Külekci — Personal CV &amp; AI Assistant</title>
+  <meta name="description" content="Personal CV of Enes Külekci — Management Information Systems undergraduate at Boğaziçi University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">EK</span>
+        <span class="brand-text">Enes Külekci</span>
+      </a>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#languages">Languages</a>
+        <a href="#sports">Sports</a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+        <button id="print-btn" class="btn btn-secondary btn-sm" type="button">Save PDF</button>
+        <button id="open-chat-top" class="btn btn-primary btn-sm" type="button">Ask AI</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <section class="hero card">
+      <div class="hero-badge-row">
+        <span class="status-pill">Boğaziçi University · MIS '29</span>
+        <span class="location-pill" id="hero-locations">Istanbul (Bebek) &amp; Silifke, Turkey</span>
+      </div>
+      <h1 id="hero-name">Enes Külekci</h1>
+      <p class="hero-subtitle" id="hero-headline">Management Information Systems Undergraduate · Boğaziçi University</p>
+      <p class="hero-pitch" id="hero-pitch">
+        2nd-year Management Information Systems undergraduate student at Boğaziçi University (2024–2029) interested in software, AI tools, global travel, and active sports.
+      </p>
+      <div class="hero-actions">
+        <a id="hero-email-link" href="mailto:enes.kulekci@hotmail.com" class="btn btn-primary">
+          Email: enes.kulekci@hotmail.com
+        </a>
+        <button id="copy-email-btn" class="btn btn-secondary" type="button">Copy Email</button>
+        <button id="hero-chat-btn" class="btn btn-ghost" type="button">Chat with my CV AI →</button>
+      </div>
+    </section>
+
+    <div class="grid-two">
+      <section id="education" class="card section-card">
+        <div class="section-header">
+          <span class="section-kicker">Academic Background</span>
+          <h2>Education</h2>
+        </div>
+        <div id="education-list" class="stack"></div>
+      </section>
+
+      <section id="languages" class="card section-card">
+        <div class="section-header">
+          <span class="section-kicker">Communication</span>
+          <h2>Languages</h2>
+        </div>
+        <div id="languages-list" class="stack"></div>
+      </section>
+    </div>
+
+    <section id="interests" class="card section-card">
+      <div class="section-header">
+        <span class="section-kicker">Focus Areas</span>
+        <h2>Interests &amp; Direction</h2>
+      </div>
+      <div id="interests-grid" class="grid-four"></div>
+    </section>
+
+    <section id="sports" class="card section-card">
+      <div class="section-header">
+        <span class="section-kicker">Athletics &amp; Discipline</span>
+        <h2>Sports &amp; Activities</h2>
+      </div>
+      <div id="sports-grid" class="grid-three"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Enes Külekci (Enes Kulekci) · <a href="mailto:enes.kulekci@hotmail.com">enes.kulekci@hotmail.com</a></p>
+  </footer>
+
+  <!-- AI Chatbot Widget -->
+  <button id="chat-fab" class="chat-fab" type="button" aria-label="Open CV AI Assistant" aria-expanded="false">
+    <span class="chat-fab-icon" aria-hidden="true">✦</span>
+    <span class="chat-fab-label">Ask AI about Enes</span>
+  </button>
+
+  <aside id="chat-drawer" class="chat-drawer" aria-label="CV AI Assistant" hidden>
+    <div class="chat-header">
+      <div>
+        <div class="chat-title">Enes's CV Assistant</div>
+        <div class="chat-subtitle">Powered by Gemini · Answers from CV data</div>
+      </div>
+      <div class="chat-header-actions">
+        <button id="chat-clear" class="icon-btn-sm" type="button" title="Clear conversation" aria-label="Clear conversation">↺</button>
+        <button id="chat-close" class="icon-btn-sm" type="button" title="Close chat" aria-label="Close chat">✕</button>
+      </div>
+    </div>
+
+    <div id="chat-messages" class="chat-messages" role="log" aria-live="polite"></div>
+
+    <div id="chat-suggestions" class="chat-suggestions" aria-label="Suggested questions"></div>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="chat-input"
+        class="chat-input"
+        type="text"
+        maxlength="600"
+        placeholder="Ask about education, languages, sports..."
+        autocomplete="off"
+        required
+      />
+      <button id="chat-send" class="btn btn-primary btn-sm" type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
