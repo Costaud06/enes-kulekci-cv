@@ -223,6 +223,34 @@ a:hover {
   padding: 36px;
 }
 
+.hero-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-photo-wrap {
+  flex-shrink: 0;
+}
+
+.hero-photo {
+  width: 176px;
+  height: 214px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 18px;
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow);
+  display: block;
+  background: var(--surface-muted);
+}
+
 .hero-badge-row {
   display: flex;
   flex-wrap: wrap;
@@ -614,6 +642,17 @@ a:hover {
 
   .hero {
     padding: 24px;
+  }
+
+  .hero-layout {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .hero-photo {
+    width: 132px;
+    height: 160px;
   }
 }
 

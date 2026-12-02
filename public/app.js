@@ -161,6 +161,12 @@
     document.getElementById("hero-pitch").textContent = cv.pitch;
     document.getElementById("hero-locations").textContent = cv.contact.locations.join(" · ");
 
+    const heroPhoto = document.getElementById("hero-photo");
+    if (heroPhoto && cv.photo) {
+      heroPhoto.src = cv.photo;
+      heroPhoto.alt = cv.name;
+    }
+
     const emailLink = document.getElementById("hero-email-link");
     emailLink.href = `mailto:${cv.contact.email}`;
     emailLink.textContent = `Email: ${cv.contact.email}`;
